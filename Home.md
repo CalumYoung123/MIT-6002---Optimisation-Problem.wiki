@@ -1,0 +1,3 @@
+Welcome to the MIT-6002---Optimisation-Problem wiki!
+
+This isn't the best code ever. But it took me a while to do and I thought it might be useful to others. The essence of it is a recursive solution returning a max value to a formula with a given set of a coefficients, where the inputs are either 0 or 10 in each case. It's sort of a binary tree problem where the binary decision is whether a higher value is created by taking 10 or 0 as the value in each case. I'd also like to extract the set of values which return the maximum solution, but for the moment at least, that eludes me. 
